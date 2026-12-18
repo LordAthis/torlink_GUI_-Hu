@@ -1,0 +1,20 @@
+{
+  "name": "torlink-hu",
+  "version": "0.1.0",
+  "description": "Magyar nyelvű, helyi webes felület a torlink (torlnk) torrentkeresőhöz / Hungarian local web GUI for torlink",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "update": "node scripts/setup.mjs --update",
+    "start": "node server.mjs",
+    "tui-hu": "node scripts/build-tui-hu.mjs"
+  },
+  "dependencies": {
+    "torlnk": "^1.12.1"
+  }
+}
