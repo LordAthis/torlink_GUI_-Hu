@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <base href="__BASE__">
+  <title>torlink</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314161c'/%3E%3Cpath d='M16 6v13m0 0l-5-5m5 5l5-5M8 25h16' stroke='%237aa2f7' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="logo">⬇</span> torlink</div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-tab="search" data-i18n="tab.search"></button>
+      <button class="tab" data-tab="downloads" data-i18n="tab.downloads"></button>
+      <button class="tab" data-tab="seeding" data-i18n="tab.seeding"></button>
+      <button class="tab" data-tab="about" data-i18n="tab.about"></button>
+    </nav>
+    <div class="spacer"></div>
+    <button id="lang" class="ghost" title="Nyelv / Language">HU</button>
+  </header>
+
+  <main>
+    <section id="view-search" class="view active">
+      <form id="searchForm" class="searchbar" autocomplete="off">
+        <input id="q" type="search" maxlength="200" data-i18n-ph="search.placeholder" autofocus>
+        <select id="cat">
+          <option value="all" data-i18n="cat.all"></option>
+          <option value="games" data-i18n="cat.games"></option>
+          <option value="movies" data-i18n="cat.movies"></option>
+          <option value="tv" data-i18n="cat.tv"></option>
+          <option value="anime" data-i18n="cat.anime"></option>
+        </select>
+        <button class="primary" type="submit" data-i18n="search.go"></button>
+      </form>
+      <form id="magnetForm" class="magnetbar" autocomplete="off">
+        <input id="magnet" type="text" data-i18n-ph="magnet.placeholder">
+        <button type="submit" data-i18n="magnet.add"></button>
+      </form>
+      <div id="searchStatus" class="status"></div>
+      <div class="tablewrap">
+        <table id="results" hidden>
+          <thead>
+            <tr>
+              <th data-i18n="col.name"></th>
+              <th class="num sortable" data-sort="sizeBytes" data-i18n="col.size"></th>
+              <th class="num sortable" data-sort="seeders" data-i18n="col.seeds"></th>
+              <th class="num" data-i18n="col.leech"></th>
+              <th data-i18n="col.source"></th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="view-downloads" class="view">
+      <div id="dlEmpty" class="empty" data-i18n="dl.empty"></div>
+      <div id="dlList" class="cards"></div>
+    </section>
+
+    <section id="view-seeding" class="view">
+      <p class="hint" data-i18n="seed.hint"></p>
+      <div id="seedEmpty" class="empty" data-i18n="seed.empty"></div>
+      <div id="seedList" class="cards"></div>
+    </section>
+
+    <section id="view-about" class="view">
+      <div class="about">
+        <h2>torlink-hu</h2>
+        <p data-i18n="about.text"></p>
+        <dl>
+          <dt data-i18n="about.guiVer"></dt><dd id="verGui">–</dd>
+          <dt data-i18n="about.coreVer"></dt><dd id="verCore">–</dd>
+          <dt data-i18n="about.folder"></dt><dd id="dirInfo" data-i18n="about.folderDefault"></dd>
+        </dl>
+        <p class="hint" data-i18n="about.legal"></p>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" type="module"></script>
+</body>
+</html>
