@@ -1,0 +1,385 @@
+{
+ "_comment": "Pontos szövegcserék az upstream forráson. Ha az upstream megváltozik, a hiányzó tételeket a build jelzi. / Exact string replacements; misses are reported at build time.",
+ "replacements": [
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "title: \"Navigate\"",
+   "to": "title: \"Navigáció\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "title: \"Search\"",
+   "to": "title: \"Keresés\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "title: \"Downloads\"",
+   "to": "title: \"Letöltések\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "title: \"Seeding\"",
+   "to": "title: \"Megosztás\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Navigate panes and lists\"",
+   "to": "\"Panelek és listák közti mozgás\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Open details\"",
+   "to": "\"Részletek\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Open folder\"",
+   "to": "\"Mappa megnyitása\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Open\"",
+   "to": "\"Megnyit\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Switch pane\"",
+   "to": "\"Panelváltás\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Back\"",
+   "to": "\"Vissza\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Default download folder\"",
+   "to": "\"Alap letöltési mappa\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Extra trackers\"",
+   "to": "\"Extra trackerek\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Quit\"",
+   "to": "\"Kilépés\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Edit search\"",
+   "to": "\"Keresés szerkesztése\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Filter list\"",
+   "to": "\"Lista szűrése\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Mark for batch\"",
+   "to": "\"Jelölés tömeges letöltéshez\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Download (shift+d: folder)\"",
+   "to": "\"Letöltés (shift+d: mappa)\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Sort results\"",
+   "to": "\"Találatok rendezése\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Hide dead torrents\"",
+   "to": "\"Halott torrentek elrejtése\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Copy magnet\"",
+   "to": "\"Magnet másolása\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Export as .torrent\"",
+   "to": "\"Mentés .torrent fájlként\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Paste magnet or .torrent\"",
+   "to": "\"Magnet / .torrent beillesztése\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Pause/resume\"",
+   "to": "\"Szünet / folytatás\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Cancel or remove (shift+c: all)\"",
+   "to": "\"Mégse / eltávolítás (shift+c: mind)\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Retry failed\"",
+   "to": "\"Sikertelenek újrapróbálása\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Download again\"",
+   "to": "\"Letöltés újra\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Export torrent file\"",
+   "to": "\"Torrentfájl mentése\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Remove (shift+c: all)\"",
+   "to": "\"Eltávolítás (shift+c: mind)\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "label: \"Move\"",
+   "to": "label: \"Mozgás\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "label: \"Keys\"",
+   "to": "label: \"Súgó\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "label: \"Switch\"",
+   "to": "label: \"Váltás\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "label: \"Folder\"",
+   "to": "label: \"Mappa\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "label: \"Export\"",
+   "to": "label: \"Mentés\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Pause\"",
+   "to": "\"Szünet\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Retry\"",
+   "to": "\"Újra\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Resume\"",
+   "to": "\"Folytat\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Remove from list\"",
+   "to": "\"Törlés a listából\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Cancel\"",
+   "to": "\"Mégse\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Remove\"",
+   "to": "\"Eltávolít\""
+  },
+  {
+   "file": "src/ui/keymap.ts",
+   "from": "\"Redownload\"",
+   "to": "\"Újraletölt\""
+  },
+  {
+   "file": "src/ui/components/Sidebar.tsx",
+   "from": "label: \"Downloads\"",
+   "to": "label: \"Letöltések\""
+  },
+  {
+   "file": "src/ui/components/Sidebar.tsx",
+   "from": "label: \"Seeding\"",
+   "to": "label: \"Megosztás\""
+  },
+  {
+   "file": "src/ui/views/Splash.tsx",
+   "from": "A curated, terminal-native torrent downloader.",
+   "to": "Válogatott, terminálos torrentletöltő."
+  },
+  {
+   "file": "src/ui/views/Splash.tsx",
+   "from": "Search, paste a magnet, or drop a .torrent…",
+   "to": "Keress, illessz be magnetet, vagy dobj be egy .torrent-et…"
+  },
+  {
+   "file": "src/ui/views/Splash.tsx",
+   "from": "<Text dimColor> search</Text>",
+   "to": "<Text dimColor> keresés</Text>"
+  },
+  {
+   "file": "src/ui/views/Splash.tsx",
+   "from": "<Text dimColor> browse</Text>",
+   "to": "<Text dimColor> böngészés</Text>"
+  },
+  {
+   "file": "src/ui/views/Splash.tsx",
+   "from": "<Text dimColor> quit</Text>",
+   "to": "<Text dimColor> kilépés</Text>"
+  },
+  {
+   "file": "src/ui/components/Downloads.tsx",
+   "from": "No downloads yet. Find something and press d to grab it.",
+   "to": "Még nincs letöltés. Keress valamit, és nyomj d-t a letöltéshez."
+  },
+  {
+   "file": "src/ui/components/Downloads.tsx",
+   "from": "title=\"downloads\"",
+   "to": "title=\"letöltések\""
+  },
+  {
+   "file": "src/ui/components/Seeding.tsx",
+   "from": "Nothing here yet. Downloads start seeding automatically when they finish, and show up here.",
+   "to": "Itt még nincs semmi. A letöltések befejezés után automatikusan megosztásra kerülnek, és itt jelennek meg."
+  },
+  {
+   "file": "src/ui/components/Seeding.tsx",
+   "from": "Downloads seed automatically when they finish. Press p to pause or resume any of them.",
+   "to": "A letöltések befejezés után automatikusan megosztásra kerülnek. A p billentyűvel szüneteltetheted őket."
+  },
+  {
+   "file": "src/ui/components/Seeding.tsx",
+   "from": "title=\"seeding\"",
+   "to": "title=\"megosztás\""
+  },
+  {
+   "file": "src/ui/components/Seeding.tsx",
+   "from": "text: \"file gone\"",
+   "to": "text: \"fájl hiányzik\""
+  },
+  {
+   "file": "src/ui/components/Seeding.tsx",
+   "from": "<Text bold dimColor>Name</Text>",
+   "to": "<Text bold dimColor>Név</Text>"
+  },
+  {
+   "file": "src/ui/components/Seeding.tsx",
+   "from": "<Text bold dimColor>Size</Text>",
+   "to": "<Text bold dimColor>Méret</Text>"
+  },
+  {
+   "file": "src/ui/components/Seeding.tsx",
+   "from": "<Text bold dimColor>Status</Text>",
+   "to": "<Text bold dimColor>Állapot</Text>"
+  },
+  {
+   "file": "src/ui/components/HelpOverlay.tsx",
+   "from": "Your downloaded files always stay on disk.",
+   "to": "A letöltött fájlok mindig a lemezeden maradnak."
+  },
+  {
+   "file": "src/ui/components/HelpOverlay.tsx",
+   "from": "Press ? or esc to close",
+   "to": "Bezárás: ? vagy esc"
+  },
+  {
+   "file": "src/ui/components/Results.tsx",
+   "from": "<Text bold dimColor>Name</Text>",
+   "to": "<Text bold dimColor>Név</Text>"
+  },
+  {
+   "file": "src/ui/components/Results.tsx",
+   "from": "<Text color={COLOR.text}> Download</Text>",
+   "to": "<Text color={COLOR.text}> Letöltés</Text>"
+  },
+  {
+   "file": "src/ui/components/Results.tsx",
+   "from": "<Text color={COLOR.text}> Copy</Text>",
+   "to": "<Text color={COLOR.text}> Másolás</Text>"
+  },
+  {
+   "file": "src/ui/components/Results.tsx",
+   "from": "<Text color={COLOR.text}> Export</Text>",
+   "to": "<Text color={COLOR.text}> Mentés</Text>"
+  },
+  {
+   "file": "src/ui/components/Results.tsx",
+   "from": "<Text dimColor> back</Text>",
+   "to": "<Text dimColor> vissza</Text>"
+  },
+  {
+   "file": "src/ui/components/Results.tsx",
+   "from": "Nothing new right now.",
+   "to": "Jelenleg nincs semmi új."
+  },
+  {
+   "file": "src/ui/components/PromptHints.tsx",
+   "from": "<Text dimColor> cancel</Text>",
+   "to": "<Text dimColor> mégse</Text>"
+  },
+  {
+   "file": "src/ui/components/FolderPrompt.tsx",
+   "from": "title = \"default download folder\"",
+   "to": "title = \"alap letöltési mappa\""
+  },
+  {
+   "file": "src/ui/components/TrackersPrompt.tsx",
+   "from": "title=\"extra trackers\"",
+   "to": "title=\"extra trackerek\""
+  },
+  {
+   "file": "src/ui/App.tsx",
+   "from": "Spinner label=\"Starting torlink\"",
+   "to": "Spinner label=\"torlink indítása\""
+  },
+  {
+   "file": "src/ui/App.tsx",
+   "from": "\"Trackers unchanged.\"",
+   "to": "\"A trackerek nem változtak.\""
+  },
+  {
+   "file": "src/ui/App.tsx",
+   "from": "\"Cleared extra trackers.\"",
+   "to": "\"Az extra trackerek törölve.\""
+  },
+  {
+   "file": "src/ui/App.tsx",
+   "from": "\"Download folder unchanged.\"",
+   "to": "\"A letöltési mappa nem változott.\""
+  },
+  {
+   "file": "src/ui/App.tsx",
+   "from": "\"Clipboard is empty.\"",
+   "to": "\"A vágólap üres.\""
+  },
+  {
+   "file": "src/ui/App.tsx",
+   "from": "\"No magnet link on the clipboard.\"",
+   "to": "\"Nincs magnet-link a vágólapon.\""
+  },
+  {
+   "file": "src/ui/App.tsx",
+   "from": "\"Couldn't read that magnet link.\"",
+   "to": "\"Ezt a magnet-linket nem sikerült beolvasni.\""
+  },
+  {
+   "file": "src/ui/App.tsx",
+   "from": "title=\"download to\"",
+   "to": "title=\"letöltés ide\""
+  },
+  {
+   "file": "src/ui/App.tsx",
+   "from": "submitLabel=\"download\"",
+   "to": "submitLabel=\"letöltés\""
+  }
+ ]
+}
